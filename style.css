@@ -1,0 +1,214 @@
+/* Import Font Modern */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+/* CSS Variables untuk Tema Modern */
+:root {
+    --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    --secondary-gradient: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    --glass-bg: rgba(255, 255, 255, 0.1);
+    --glass-border: rgba(255, 255, 255, 0.2);
+    --shadow-modern: 0 8px 32px rgba(0, 0, 0, 0.1);
+    --glow-effect: 0 0 20px rgba(102, 126, 234, 0.5);
+}
+
+/* Reset dan Font */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--primary-gradient);
+    color: #333;
+    overflow-x: hidden;
+    animation: fadeIn 1.2s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+/* WELCOME PAGE */
+.welcome-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Judul Welcome */
+.welcome-page h1 {
+    font-size: 48px;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 30px;
+}
+
+/* Logo */
+.welcome-page img {
+    width: 200px;
+    margin-bottom: 12px;
+}
+
+/* Tombol utama */
+.btn-primary {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    padding: 14px 40px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-block;
+    transition: all 0.3s ease;
+    box-shadow: var(--shadow-modern);
+}
+
+.btn-primary:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--glow-effect);
+}
+
+
+/* Login Page */
+.login-bg {
+    background: var(--primary-gradient);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 25px;
+    background: var(--glass-bg);
+    backdrop-filter: blur(20px);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--shadow-modern);
+    animation: slideUp 0.8s ease-out;
+    padding: 40px;
+}
+
+@keyframes slideUp {
+    from { transform: translateY(50px); opacity: 0; scale: 0.9; }
+    to { transform: translateY(0); opacity: 1; scale: 1; }
+}
+
+/* Navbar */
+.navbar {
+    background: var(--glass-bg);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--glass-border);
+    box-shadow: var(--shadow-modern);
+    transition: all 0.3s;
+}
+
+.navbar:hover {
+    box-shadow: var(--glow-effect);
+}
+
+/* Cards (Dashboard, dll.) */
+.status-card, .card {
+    border-radius: 20px;
+    background: var(--glass-bg);
+    backdrop-filter: blur(15px);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--shadow-modern);
+    transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    overflow: hidden;
+}
+
+.status-card:hover, .card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: var(--glow-effect);
+}
+
+.status-card.pulse {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { box-shadow: var(--shadow-modern); }
+    50% { box-shadow: var(--glow-effect); }
+    100% { box-shadow: var(--shadow-modern); }
+}
+
+
+/* Map (Peta) */
+#map {
+    border-radius: 20px;
+    box-shadow: var(--shadow-modern);
+    border: 1px solid var(--glass-border);
+}
+
+/* Video (Kamera) */
+#cameraStream {
+    border-radius: 20px;
+    box-shadow: var(--shadow-modern);
+    border: 1px solid var(--glass-border);
+}
+
+/* Form (Laporan) */
+#reportForm {
+    background: var(--glass-bg);
+    backdrop-filter: blur(15px);
+    padding: 30px;
+    border-radius: 20px;
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--shadow-modern);
+}
+
+/* List Groups (Evakuasi berita) */
+.list-group-item {
+    border-radius: 15px;
+    margin-bottom: 15px;
+    background: var(--glass-bg);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--glass-border);
+    transition: all 0.3s;
+}
+
+.list-group-item:hover {
+    background: rgba(102, 126, 234, 0.1);
+    transform: translateX(10px);
+}
+
+/* Admin Navbar */
+.navbar.bg-danger {
+    background: linear-gradient(135deg, #ff6b6b, #ee5a24) !important;
+}
+
+/* Table (Admin) */
+.table {
+    border-radius: 20px;
+    overflow: hidden;
+    background: var(--glass-bg);
+    backdrop-filter: blur(15px);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--shadow-modern);
+}
+
+/* Responsivitas */
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 80px 0;
+    }
+    .container {
+        padding: 0 20px;
+    }
+    .feature-card, .status-card, .card {
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .login-card {
+        padding: 20px;
+    }
+    #map, #cameraStream {
+        height: 300px !important;
+    }
+}

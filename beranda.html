@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="id">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Beranda - Flood Sense</title>
+		<script src="https://cdn.tailwindcss.com"></script>
+    <style>
+    :root {
+    --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    --secondary-gradient: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    --glass-bg: rgba(255, 255, 255, 0.15);
+    --glass-border: rgba(255, 255, 255, 0.25);
+    --shadow-modern: 0 10px 30px rgba(2,6,23,0.12);
+    --glow-effect: 0 0 20px rgba(102, 126, 234, 0.45);
+  }
+  /* ==== FIX GRADIENT === */
+  .bg-primary-gradient {
+    background: var(--primary-gradient);
+  }
+  .bg-secondary-gradient {
+    background: var(--secondary-gradient);
+  }
+  .soft-card {
+    box-shadow: var(--shadow-modern);
+  }
+</style>
+	</head>
+    
+	<body class="bg-white min-h-screen font-sans pt-20">
+    <header>
+        <!-- Navbar  -->
+         <nav class="fixed top-0 left-0 w-full bg-[var(--glass-bg)] backdrop-blur-xl border-b border-[var(--glass-border)] shadow-[var(--shadow-modern)] z-50">
+		<div class="max-w-6xl mx-auto px-6">
+			<div class="flex items-center justify-between py-3">
+				<a href="beranda.html" class="flex items-center gap-3">
+					<div class="w-10 h-10 rounded-full flex items-center justify-center text-white font-bold bg-[var(--primary-gradient)] shadow-[var(--glow-effect)]">FS</div>
+					<span class="text-xl font-bold text-gray-800">Flood Sense</span>
+				</a>
+
+				<div class="hidden md:flex items-center gap-6">
+					<a href="beranda.html" class="text-gray-700 hover:text-pink-500">Beranda</a>
+					<a href="notifikasi.html" class="text-gray-700 hover:text-pink-500">Notifikasi</a>
+					<a href="berita.html" class="text-gray-700 hover:text-pink-500">Berita</a>
+					<a href="peta.html" class="text-gray-700 hover:text-pink-500">Peta</a>
+					<a href="kamera.html" class="text-gray-700 hover:text-pink-500">Kamera</a>
+					<a href="laporan.html" class="text-gray-700 hover:text-pink-500">Laporan</a>
+                    <a href="evakuasi.html" class="text-gray-700 hover:text-pink-500">Evakuasi</a>
+					 <a href="about us.html" class="text-gray-700 hover:text-pink-500">About Us</a>
+				</div>
+
+				<div class="flex items-center gap-3">
+					<a href="login.html" class="px-3 py-1 rounded-md text-sm bg-secondary-gradient text-white shadow-[var(--glow-effect)]">Masuk</a>
+					<button class="md:hidden text-gray-700">
+						<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+					</button>
+				</div>
+			</div>
+
+			<!-- Search row -->
+			<div class="flex items-center gap-4 py-2">
+				<div class="flex-1">
+					<div class="relative max-w-2xl mx-auto">
+						<svg class="w-5 h-5 text-gray-400 absolute left-4 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35m0 0A7 7 0 1116.65 16.65z"></path></svg>
+						<input placeholder="Cari" class="w-full pl-12 pr-4 py-2 rounded-full bg-white placeholder-gray-400 shadow-sm focus:outline-none" />
+					</div>
+				</div>
+				<button class="w-10 h-10 rounded-full bg-white shadow flex items-center justify-center">
+					<svg class="w-5 h-5 text-gray-700" fill="currentColor" viewBox="0 0 24 24"><path d="M12 12a5 5 0 100-10 5 5 0 000 10zm0 2c-4.418 0-8 2.239-8 5v1h16v-1c0-2.761-3.582-5-8-5z"/></svg>
+				</button>
+			</div>
+		</div>
+	</nav>
+    </header>
+	
+
+			<!-- Hero full-width section -->
+			</div>
+			<section class="w-full bg-primary-gradient py-32 relative overflow-hidden">
+				<div class="max-w-6xl mx-auto px-6 relative">
+					<div class="rounded-3xl p-16 md:p-24 relative flex flex-col md:flex-row items-center gap-12 bg-[var(--glass-bg)] backdrop-blur-xl border border-[var(--glass-border)] shadow-[var(--shadow-modern)]">
+						<!-- Carousel arrows (desktop) -->
+						<button id="hero-prev" aria-label="Previous slide" class="absolute left-4 top-1/2 -translate-y-1/2 bg-white rounded-full p-2 shadow">
+							<svg class="w-5 h-5 text-blue-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+						</button>
+						<button id="hero-next" aria-label="Next slide" class="absolute right-4 top-1/2 -translate-y-1/2 bg-white rounded-full p-2 shadow">
+							<svg class="w-5 h-5 text-blue-700" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+						</button>
+
+						<div class="flex-1 text-center md:text-left">
+							<h2 class="text-4xl md:text-6xl font-extrabold text-white">Flood Sense</h2>
+							<p class="mt-4 text-white/90 max-w-2xl mx-auto md:mx-0">Pantau banjir secara real-time, kirim laporan, lihat lokasi evakuasi, dan dapatkan notifikasi penting.</p>
+						</div>
+
+						<div class="flex-1 flex justify-center md:justify-end">
+							<div class="w-full max-w-md md:max-w-lg h-56 bg-white/90 rounded-xl flex items-center justify-center soft-card overflow-hidden relative">
+								<div id="hero-slides" class="flex w-full h-full transition-transform duration-700">
+									<div class="min-w-full flex items-center justify-center p-4">
+										<svg class="w-full h-full" viewBox="0 0 320 170" xmlns="http://www.w3.org/2000/svg">
+											<rect width="320" height="170" rx="16" fill="#E6F6FF" />
+											<g fill="#8ED0FF"><ellipse cx="110" cy="125" rx="110" ry="24" /></g>
+											<g fill="#FFB46E"><rect x="44" y="66" width="74" height="48" rx="6" /><rect x="190" y="50" width="64" height="36" rx="6" /></g>
+											<g fill="#74C69D"><circle cx="260" cy="74" r="16" /></g>
+										</svg>
+									</div>
+									<div class="min-w-full flex items-center justify-center p-4">
+										<svg class="w-full h-full" viewBox="0 0 320 170" xmlns="http://www.w3.org/2000/svg">
+											<rect width="320" height="170" rx="16" fill="#DCEFFF" />
+											<g fill="#9FD8FF"><ellipse cx="110" cy="125" rx="110" ry="24" /></g>
+											<g fill="#FFD2A6"><rect x="44" y="66" width="74" height="48" rx="6" /><rect x="190" y="50" width="64" height="36" rx="6" /></g>
+											<g fill="#8FD9B6"><circle cx="260" cy="74" r="16" /></g>
+										</svg>
+									</div>
+									<div class="min-w-full flex items-center justify-center p-4">
+										<svg class="w-full h-full" viewBox="0 0 320 170" xmlns="http://www.w3.org/2000/svg">
+											<rect width="320" height="170" rx="16" fill="#EAF8F0" />
+											<g fill="#BFEFE0"><ellipse cx="110" cy="125" rx="110" ry="24" /></g>
+											<g fill="#FFD6C2"><rect x="44" y="66" width="74" height="48" rx="6" /><rect x="190" y="50" width="64" height="36" rx="6" /></g>
+											<g fill="#9ED7C0"><circle cx="260" cy="74" r="16" /></g>
+										</svg>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<!-- decorative bottom wave to separate hero and content -->
+				<svg class="absolute bottom-0 left-0 w-full" viewBox="0 0 1440 120" xmlns="http://www.w3.org/2000/svg"><path fill="#ffffff" d="M0,32 C240,96 480,0 720,32 C960,64 1200,16 1440,64 L1440,120 L0,120 Z"></path></svg>
+			</section>
+			<!-- Features section -->
+		<section class="py-16 bg-white" data-aos="fade-up">
+  <div class="max-w-6xl mx-auto px-6">
+    
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-800">
+      Fitur Utama
+    </h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      
+      <!-- Card 1 -->
+      <div data-aos="slide-right"
+           class="bg-white rounded-2xl shadow-lg p-8 text-center hover:-translate-y-2 hover:shadow-2xl transition duration-300">
+        <div class="w-14 h-14 mx-auto mb-4 rounded-xl bg-blue-100 flex items-center justify-center">
+          <svg class="w-7 h-7 text-blue-600" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 2C8.134 2 5 5.134 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.866-3.134-7-7-7z"/>
+          </svg>
+        </div>
+        <h5 class="text-xl font-semibold mb-2 text-gray-800">
+          Peta Lokasi Banjir
+        </h5>
+        <p class="text-gray-600">
+          Pantau titik banjir real-time dengan visualisasi peta.
+        </p>
+      </div>
+
+      <!-- Card 2 -->
+      <div data-aos="fade-up"
+           class="bg-white rounded-2xl shadow-lg p-8 text-center hover:-translate-y-2 hover:shadow-2xl transition duration-300">
+        <div class="w-14 h-14 mx-auto mb-4 rounded-xl bg-red-100 flex items-center justify-center">
+          <svg class="w-7 h-7 text-red-600" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 22c1.104 0 2-.896 2-2h-4c0 1.104.896 2 2 2zm6-6V11a6 6 0 10-12 0v5l-2 2v1h16v-1l-2-2z"/>
+          </svg>
+        </div>
+        <h5 class="text-xl font-semibold mb-2 text-gray-800">
+          Notifikasi Darurat
+        </h5>
+        <p class="text-gray-600">
+          Dapatkan alert langsung ke HP tentang status banjir.
+        </p>
+      </div>
+
+      <!-- Card 3 -->
+      <div data-aos="slide-left"
+           class="bg-white rounded-2xl shadow-lg p-8 text-center hover:-translate-y-2 hover:shadow-2xl transition duration-300">
+        <div class="w-14 h-14 mx-auto mb-4 rounded-xl bg-green-100 flex items-center justify-center">
+          <svg class="w-7 h-7 text-green-600" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M21 6h-2v9H5v2c0 1.1.9 2 2 2h10l4 4V8c0-1.1-.9-2-2-2z"/>
+          </svg>
+        </div>
+        <h5 class="text-xl font-semibold mb-2 text-gray-800">
+          Laporan Warga
+        </h5>
+        <p class="text-gray-600">
+          Laporkan banjir di sekitar Anda dengan mudah.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+			<!-- floating card placed after hero so it does not overlap (more spacing) -->
+			<div class="max-w-6xl bg-white mx-auto px-6 -mt-6 md:-mt-10">
+				<div class="mt-12 md:mt-16 bg-white rounded-2xl p-8 md:p-10 soft-card">
+					<div class="grid grid-cols-4 gap-6 md:gap-8">
+						<a href="laporan.html" class="flex flex-col items-center text-gray-700 hover:bg-blue-50 rounded-lg p-3 transition">
+							<div class="w-16 h-16 rounded-xl bg-blue-50 flex items-center justify-center mb-3">
+								<svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m2 0a2 2 0 10-4 0"/></svg>
+							</div>
+							<span class="text-sm">Laporan</span>
+						</a>
+
+						<a href="evakuasi.html" class="flex flex-col items-center text-gray-700 hover:bg-blue-50 rounded-lg p-3 transition">
+							<div class="w-16 h-16 rounded-xl bg-blue-50 flex items-center justify-center mb-3">
+								<svg class="w-8 h-8 text-blue-600" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a5 5 0 00-5 5v2H5v2h14V9h-2V7a5 5 0 00-5-5z"/></svg>
+							</div>
+							<span class="text-sm">Tempat Evakuasi</span>
+						</a>
+
+						<a href="kamera.html" class="flex flex-col items-center text-gray-700 hover:bg-blue-50 rounded-lg p-3 transition">
+							<div class="w-16 h-16 rounded-xl bg-blue-50 flex items-center justify-center mb-3">
+								<svg class="w-8 h-8 text-blue-600" fill="currentColor" viewBox="0 0 24 24"><path d="M21 10.5a8.38 8.38 0 01-.9 3.8"/></svg>
+							</div>
+							<span class="text-sm">Live Camera</span>
+						</a>
+
+						<a href="notifikasi.html" class="flex flex-col items-center text-gray-700 hover:bg-blue-50 rounded-lg p-3 transition">
+							<div class="w-16 h-16 rounded-xl bg-blue-50 flex items-center justify-center mb-3">
+								<svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 17h5l-1.405-1.405"/></svg>
+							</div>
+							<span class="text-sm">Notifikasi</span>
+						</a>
+
+						<a href="peta.html" class="flex flex-col items-center text-gray-700 hover:bg-blue-50 rounded-lg p-3 transition">
+							<div class="w-16 h-16 rounded-xl bg-blue-50 flex items-center justify-center mb-3">
+								<svg class="w-8 h-8 text-blue-600" fill="currentColor" viewBox="0 0 24 24"><path d="M3 12l2-2 4 4 8-8 4 4v6H3z"/></svg>
+							</div>
+							<span class="text-sm">Peta Real-Time</span>
+						</a>
+
+						<a href="admin-statistik.html" class="flex flex-col items-center text-gray-700 hover:bg-blue-50 rounded-lg p-3 transition">
+							<div class="w-16 h-16 rounded-xl bg-blue-50 flex items-center justify-center mb-3">
+								<svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3v18h18"/></svg>
+							</div>
+							<span class="text-sm">Grafik</span>
+						</a>
+
+						<a href="dashboard.html" class="flex flex-col items-center text-gray-700 hover:bg-blue-50 rounded-lg p-3 transition">
+							<div class="w-16 h-16 rounded-xl bg-blue-50 flex items-center justify-center mb-3">
+								<svg class="w-8 h-8 text-blue-600" fill="currentColor" viewBox="0 0 24 24"><path d="M12 12a5 5 0 100-10 5 5 0 000 10z"/></svg>
+							</div>
+							<span class="text-sm">Feedback</span>
+						</a>
+
+						<a href="admin-dashboard.html" class="flex flex-col items-center text-gray-700 hover:bg-blue-50 rounded-lg p-3 transition">
+							<div class="w-16 h-16 rounded-xl bg-blue-50 flex items-center justify-center mb-3">
+								<svg class="w-8 h-8 text-blue-600" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4 2 7L12 16z"/></svg>
+							</div>
+							<span class="text-sm">Lainnya</span>
+						</a>
+					</div>
+				</div>
+			</div>
+			<div class="max-w-6xl mx-auto pt-8 px-6">
+				<div class="h-32"></div>
+		</div>
+	</body>
+	<script>
+		(function(){
+			const slides = document.getElementById('hero-slides');
+			const prev = document.getElementById('hero-prev');
+			const next = document.getElementById('hero-next');
+			if(!slides) return;
+			let idx = 0;
+			const total = slides.children.length;
+			function goTo(i){
+				idx = (i + total) % total;
+				slides.style.transform = 'translateX(' + (-idx*100) + '%)';
+			}
+			let timer = setInterval(()=> goTo(idx+1), 2000);
+			function restart(){ clearInterval(timer); timer = setInterval(()=> goTo(idx+1), 2000); }
+			if(prev){ prev.addEventListener('click', ()=>{ goTo(idx-1); restart(); }); }
+			if(next){ next.addEventListener('click', ()=>{ goTo(idx+1); restart(); }); }
+		})();
+		src="https://unpkg.com/aos@2.3.1/dist/aos.js";
+	</script>
+</html>
